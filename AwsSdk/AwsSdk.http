@@ -1,0 +1,6 @@
+@AwsSdk_HostAddress = http://localhost:5005
+
+GET {{AwsSdk_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
